@@ -1,5 +1,6 @@
 {
-  "name": "@figma/my-make-file",
+  "name": "master-data-governance-tool",
+  "description": "Master Data Governance Tool - Enterprise MDM Change Management Solution",
   "private": true,
   "version": "0.0.1",
   "type": "module",
