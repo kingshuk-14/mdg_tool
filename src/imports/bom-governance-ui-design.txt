@@ -1,0 +1,406 @@
+Create a **modern enterprise UI design in Figma** for a system called **BOM Governance – MDG BOM Change Management**.
+
+This application is used in manufacturing companies to create and manage **Bill of Materials (BOM) change requests**.
+
+The design must **replace an old SAP-style interface with a modern enterprise dashboard** while keeping the process structured and easy to implement with **HTML, CSS, and C# backend**.
+
+Avoid experimental UI or complex animations.
+Focus on **clean, professional, enterprise software design**.
+
+The design should follow patterns similar to:
+
+• Linear
+• Vercel dashboard
+• GitHub
+• ChatGPT sidebar layout
+
+The UI must look like a **professional internal enterprise tool used by supply chain teams and engineers**.
+
+---
+
+GLOBAL LAYOUT STRUCTURE
+
+The application should contain:
+
+• Left collapsible sidebar navigation
+• Top navigation bar
+• Main workspace area
+
+Sidebar should behave like **ChatGPT sidebar** and support collapsing.
+
+Use a **12-column grid layout** and 8px spacing system.
+
+---
+
+COLOR SYSTEM
+
+Create **both Light Theme and Dark Theme versions**.
+
+LIGHT THEME
+
+Background: #FFFFFF
+Card Background: #F7F7F8
+Borders: #E5E7EB
+Primary Text: #111111
+Secondary Text: #6B7280
+
+Accent Color: #FF7A00 (orange theme replacing SAP blue)
+
+DARK THEME
+
+Background: #0F0F0F
+Card Background: #1A1A1A
+Borders: #2A2A2A
+Primary Text: #FFFFFF
+Secondary Text: #A1A1AA
+
+Accent Color: #FF7A00
+
+Use orange only for:
+
+• Primary buttons
+• Active step indicator
+• Important actions
+
+---
+
+TYPOGRAPHY
+
+Use:
+
+Inter
+or
+Segoe UI
+
+Hierarchy:
+
+Page Title – Large Bold
+Section Title – Medium Bold
+Labels – Medium
+Secondary text – Light Gray
+
+---
+
+SIDEBAR NAVIGATION
+
+Design a modern collapsible sidebar.
+
+Sections:
+
+Dashboard
+
+BOM Management
+• Create BOM
+• Upload BOM via Excel
+• My Change Requests
+
+Workflow
+• Pending Approvals
+• Completed Requests
+
+Documents
+• Change Documents
+
+Bottom area:
+
+User profile
+Logout
+
+Active page should highlight with **orange indicator**.
+
+---
+
+TOP NAVIGATION BAR
+
+Include:
+
+Application title: BOM Governance
+
+Global search field
+
+Notification icon
+
+User avatar with dropdown
+
+---
+
+HOME DASHBOARD PAGE
+
+Title:
+
+BOM Governance Dashboard
+
+Create two main action cards.
+
+CARD 1
+
+Create BOM
+Description: Create a new BOM change request using guided workflow.
+
+Button: Start Creating
+
+CARD 2
+
+Upload BOM via Excel
+Description: Upload BOM template and automatically generate a change request.
+
+Button: Upload Excel
+
+Below the cards create a **Recent Change Requests table**.
+
+Columns:
+
+Request ID
+Description
+Material
+Plant
+Created By
+Status
+Progress
+
+Statuses:
+
+Draft
+Pending Approval
+Approved
+Completed
+
+Progress should show **step progress indicator**.
+
+---
+
+CREATE BOM WORKFLOW
+
+This is the core feature.
+
+Design a **visual workflow stepper** at the top with **connected lines between steps**.
+
+Example structure:
+
+(1) General Data —— (2) Reason for Changes —— (3) Changes —— (4) Review —— (5) Submit
+
+Steps should be connected using a **horizontal wire or line** so the entire process flow is visible.
+
+The current step should be highlighted with the **orange accent color**.
+
+Completed steps should show a check icon.
+
+---
+
+STEP 1 – GENERAL DATA
+
+Form layout inside cards.
+
+Section: General Information
+
+Fields:
+
+Description (text input)
+
+Change Type (dropdown)
+Default: BOM Change Request
+
+Section: Material Information
+
+Plant (dropdown)
+
+BOM Usage (dropdown)
+
+Material Number (search field with lookup icon)
+
+Section: Control Data
+
+Due Date (date picker)
+
+Priority (dropdown)
+
+Reason (dropdown)
+
+Buttons at bottom:
+
+Save Draft
+Next
+
+---
+
+STEP 2 – REASON FOR CHANGES
+
+Title:
+
+Reason for Change
+
+Large explanation text area.
+
+Below include an **Attachments section** with drag and drop file upload.
+
+Buttons:
+
+Previous
+Next
+
+---
+
+STEP 3 – CHANGES (IMPORTANT)
+
+This is the **core MDG BOM modification page**.
+
+Divide into two tabs.
+
+TAB 1
+
+Header Information
+
+Fields:
+
+Base Quantity
+Alternative BOM
+Lab Office
+Description
+
+TAB 2
+
+Items / Components Table
+
+Columns:
+
+Component Number
+Component Description
+Quantity
+Unit of Measure
+Plant
+Storage Location
+Actions
+
+Above table include buttons:
+
+Add Row
+Copy Row
+Delete Row
+
+Table must look like **modern enterprise data grid**.
+
+---
+
+STEP 4 – REVIEW PAGE
+
+Display a summary of all entered information.
+
+Sections:
+
+General Information
+Material Information
+Header Information
+Components List
+
+Use card layouts.
+
+Buttons:
+
+Back
+Submit Request
+
+---
+
+STEP 5 – SUBMISSION CONFIRMATION
+
+Show success message.
+
+Title:
+
+Change Request Submitted Successfully
+
+Display:
+
+Request ID
+Current Status
+Assigned Processor
+Estimated Completion Time
+
+Include **workflow progress visualization**.
+
+Example:
+
+Submitted → Processing → Approval → Completed
+
+---
+
+UPLOAD BOM VIA EXCEL PAGE
+
+Design a file upload interface.
+
+Include:
+
+Drag and drop upload area
+
+Upload button
+
+Instructions:
+
+Download BOM template
+Upload completed template
+
+After upload show processing state:
+
+Processing BOM file
+Validating data
+Creating change request
+
+Show progress indicator.
+
+---
+
+MY CHANGE REQUESTS PAGE
+
+Design a modern table view.
+
+Columns:
+
+Request ID
+Description
+Material
+Plant
+Status
+Created Date
+Actions
+
+Add filters at top:
+
+Status filter
+Date filter
+Search field
+
+---
+
+DESIGN COMPONENTS
+
+Create reusable components for:
+
+Sidebar
+Top navbar
+Buttons
+Input fields
+Dropdowns
+Tables
+Cards
+Upload area
+Progress bar
+Workflow stepper
+
+Spacing should follow **8px spacing system**.
+
+---
+
+IMPORTANT DESIGN REQUIREMENT
+
+The design must be:
+
+• Enterprise ready
+• Simple to implement in HTML and CSS
+• Suitable for C# backend web application
+• Structured like real SAP business workflow
+
+Avoid unrealistic UI elements that cannot be built.
+
+Focus on usability for **engineering and supply chain users managing BOM changes**.
+
+Create **separate Figma frames for Light Theme and Dark Theme versions of the UI**.
